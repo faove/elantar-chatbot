@@ -10,3 +10,4 @@ langchain-chatbot/
 ├── Dockerfile                  # Imagen de Docker
 ├── docker-compose.yml          # Orquestador (opcional, para exponer puertos)
 └── README.md
+# elantar-chatbot
